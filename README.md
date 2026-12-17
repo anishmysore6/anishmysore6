@@ -1,4 +1,4 @@
-# Hi, I'm Anish Mysore 👋
+# Hi, I'm Anish 👋
 
 I'm a **Computer Science freshman at Virginia Commonwealth University (VCU)**, in the College of Engineering. I'm interested in **AI** and I'm working toward an AI minor. I like building things I can actually see, hear, and play with: webcam apps, voice assistants, games, and local AI tools.
 
