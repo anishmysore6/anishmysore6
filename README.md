@@ -67,9 +67,10 @@ I'm a **Computer Science freshman at Virginia Commonwealth University (VCU)**, i
 
 ## 📫 Get in touch
 
-- GitHub: [@YOUR-GITHUB-USERNAME](https://github.com/YOUR-GITHUB-USERNAME)
-- LinkedIn: *add your link here*
-- Email: *add your email here*
+- GitHub: [@YOUR-GITHUB-USERNAME](https://github.com/anishmysore6)
+- LinkedIn: [*add your link here*](https://www.linkedin.com/in/anish-mysore-1b3409446/skills/edit/forms/new/)
+- VCU Email: [*add your email here*](mysoreas@vcu.edu)
+- Email: [*add your email here*](anishmysore6@gmail.com)
 
 ---
 *Always building something new. Check back soon!* 🚀
